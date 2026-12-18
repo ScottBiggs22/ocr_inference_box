@@ -1,0 +1,420 @@
+{
+ "PaddlePaddle/PaddleOCR-VL-1.6": {
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "files": [
+   {
+    "path": ".eval_results/real5_omnidocbench.yaml",
+    "size": 1418,
+    "sha256": null,
+    "git_oid": "57e6759f2c21614b485d2308714b7fe16821120d"
+   },
+   {
+    "path": ".gitattributes",
+    "size": 1570,
+    "sha256": null,
+    "git_oid": "52373fe24473b1aa44333d318f578ae6bf04b49b"
+   },
+   {
+    "path": "LICENSE",
+    "size": 11376,
+    "sha256": null,
+    "git_oid": "0491a00e80b424eb709078b57e35d8b83ffee985"
+   },
+   {
+    "path": "README.md",
+    "size": 21424,
+    "sha256": null,
+    "git_oid": "58e9801f72ad5f992f0fc2e397ccf0fb014e5e5f"
+   },
+   {
+    "path": "added_tokens.json",
+    "size": 25381,
+    "sha256": null,
+    "git_oid": "6a2790e1462ecb007f9b92dfb00f594701462889"
+   },
+   {
+    "path": "chat_template.jinja",
+    "size": 1474,
+    "sha256": null,
+    "git_oid": "d8b8c271d7a7245d4937098f53aa372cff3dba70"
+   },
+   {
+    "path": "config.json",
+    "size": 2155,
+    "sha256": null,
+    "git_oid": "d35c2f21025a0c597eadad7def0529c65a2a59d6"
+   },
+   {
+    "path": "configuration_paddleocr_vl.py",
+    "size": 8104,
+    "sha256": null,
+    "git_oid": "a8fd139287293301b287db6dfdaac21d7ad1a236"
+   },
+   {
+    "path": "generation_config.json",
+    "size": 133,
+    "sha256": null,
+    "git_oid": "ba87d71b9881c1d52f0be4286fb63e381ce3febf"
+   },
+   {
+    "path": "image_processing_paddleocr_vl.py",
+    "size": 25032,
+    "sha256": null,
+    "git_oid": "f7e28fd3c1971331581f73d573b9c4a2a4ce7a58"
+   },
+   {
+    "path": "inference.yml",
+    "size": 43,
+    "sha256": null,
+    "git_oid": "93f88dfb31b6dbc3f529094ccfe26ddec98fa8ad"
+   },
+   {
+    "path": "model.safetensors",
+    "size": 1917255968,
+    "sha256": "85a479d506a11e724e7285d395c551be69f41dbc16b6342d3cacfb189aed71db",
+    "git_oid": "04667d00268d801a65293c1041e0fa4ad2ef573b"
+   },
+   {
+    "path": "modeling_paddleocr_vl.py",
+    "size": 110957,
+    "sha256": null,
+    "git_oid": "1e76db41ef6c4fb8316c1c30480f1e8e28aa7299"
+   },
+   {
+    "path": "preprocessor_config.json",
+    "size": 641,
+    "sha256": null,
+    "git_oid": "d873cd63d04d9e6243999759fc30f7752dab3222"
+   },
+   {
+    "path": "processing_paddleocr_vl.py",
+    "size": 12253,
+    "sha256": null,
+    "git_oid": "73c3faeff201555fc7b52709848e3c669419dbb1"
+   },
+   {
+    "path": "processor_config.json",
+    "size": 137,
+    "sha256": null,
+    "git_oid": "033053ac4d8b5de2e47884ce85a6b4939cc58e87"
+   },
+   {
+    "path": "special_tokens_map.json",
+    "size": 1151,
+    "sha256": null,
+    "git_oid": "dcd70aaa8c9987899d7593995546d9c0cfc6a1f3"
+   },
+   {
+    "path": "tokenizer.json",
+    "size": 11189060,
+    "sha256": "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d",
+    "git_oid": "e42528d5cae447340ed0a3e403001c88fe9b0f17"
+   },
+   {
+    "path": "tokenizer.model",
+    "size": 1614363,
+    "sha256": "34ef7db83df785924fb83d7b887b6e822a031c56e15cff40aaf9b982988180df",
+    "git_oid": "81e33aa7fdb8ef76fceb1a69f1997021f3056770"
+   },
+   {
+    "path": "tokenizer_config.json",
+    "size": 186947,
+    "sha256": null,
+    "git_oid": "cd9eb7da01a3209f4fb9b3561e04be022cd87764"
+   }
+  ]
+ },
+ "Qwen/Qwen3-VL-4B-Instruct": {
+  "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "files": [
+   {
+    "path": ".gitattributes",
+    "size": 1519,
+    "sha256": null,
+    "git_oid": "a6344aac8c09253b3b630fb776ae94478aa0275b"
+   },
+   {
+    "path": "README.md",
+    "size": 7133,
+    "sha256": null,
+    "git_oid": "542417095b66d3fc13be22bbf6722928787b8ef4"
+   },
+   {
+    "path": "chat_template.json",
+    "size": 5502,
+    "sha256": null,
+    "git_oid": "e49e75bdda104c8de941eb20e0b3765184fb27bc"
+   },
+   {
+    "path": "config.json",
+    "size": 1505,
+    "sha256": null,
+    "git_oid": "22be8bb79043d39840ca5e70d7a2dab80311602c"
+   },
+   {
+    "path": "generation_config.json",
+    "size": 269,
+    "sha256": null,
+    "git_oid": "e116347d7ef42621c7a5957f82c015c38d939c1f"
+   },
+   {
+    "path": "merges.txt",
+    "size": 1671839,
+    "sha256": null,
+    "git_oid": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+   },
+   {
+    "path": "model-00001-of-00002.safetensors",
+    "size": 4967229296,
+    "sha256": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9",
+    "git_oid": "c76bab650cbb4864c0f85f6d3af26ba3fe857165"
+   },
+   {
+    "path": "model-00002-of-00002.safetensors",
+    "size": 3908490048,
+    "sha256": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6",
+    "git_oid": "e2792feb019e73e6f15d89bc62295fd424807583"
+   },
+   {
+    "path": "model.safetensors.index.json",
+    "size": 64742,
+    "sha256": null,
+    "git_oid": "3b52de97496e2f4501dfa92a87642f60db3e22a1"
+   },
+   {
+    "path": "preprocessor_config.json",
+    "size": 390,
+    "sha256": null,
+    "git_oid": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64"
+   },
+   {
+    "path": "tokenizer.json",
+    "size": 7032403,
+    "sha256": null,
+    "git_oid": "c6cc1014128b19d1fc46b1d30a23e3b1d35db421"
+   },
+   {
+    "path": "tokenizer_config.json",
+    "size": 10868,
+    "sha256": null,
+    "git_oid": "d3d3763207692c78780f4bf42d4dadf49a5c8012"
+   },
+   {
+    "path": "video_preprocessor_config.json",
+    "size": 385,
+    "sha256": null,
+    "git_oid": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe"
+   },
+   {
+    "path": "vocab.json",
+    "size": 2776833,
+    "sha256": null,
+    "git_oid": "4783fe10ac3adce15ac8f358ef5462739852c569"
+   }
+  ]
+ },
+ "PaddlePaddle/PP-DocLayoutV3": {
+  "revision": "241f8bdfc77a7c7bee915a5057aaee58c235a8d3",
+  "license": "apache-2.0",
+  "files": [
+   {
+    "path": ".gitattributes",
+    "size": 1575,
+    "sha256": null,
+    "git_oid": "c48a31d8dce80bfbfe392212dc49792e212a6436"
+   },
+   {
+    "path": "README.md",
+    "size": 12092,
+    "sha256": null,
+    "git_oid": "3b22ab9b69ed88281455807cc3d7917f7748827b"
+   },
+   {
+    "path": "inference.json",
+    "size": 1196890,
+    "sha256": null,
+    "git_oid": "5fd3ae9d9615dd36cd2134551a3bcc60d222ed21"
+   },
+   {
+    "path": "inference.pdiparams",
+    "size": 130806572,
+    "sha256": "70bd316b0582769ec968829fd1feb1a6a58b7c941b938327e551b6b12b45c137",
+    "git_oid": "87ad817138031fb925e57b59f92ff249f7d57c20"
+   },
+   {
+    "path": "inference.yml",
+    "size": 1482,
+    "sha256": null,
+    "git_oid": "ed7472400b398e0e0e032893f7986b32692980e7"
+   }
+  ]
+ },
+ "PaddlePaddle/PP-DocLayoutV4": {
+  "revision": "d77d29861881a39d6ca2585a586c34d8e0caffb1",
+  "license": "apache-2.0",
+  "files": [
+   {
+    "path": ".gitattributes",
+    "size": 1629,
+    "sha256": null,
+    "git_oid": "287ce1e2e0a39c118b411010ddca0f5cda6d29d7"
+   },
+   {
+    "path": "README.md",
+    "size": 19755,
+    "sha256": null,
+    "git_oid": "1ee0760beae320fb238d97bb95055841d6cd18ed"
+   },
+   {
+    "path": "inference.json",
+    "size": 1277796,
+    "sha256": null,
+    "git_oid": "59f65c92b86a4139e9e55a87d2dbf3362425adf8"
+   },
+   {
+    "path": "inference.pdiparams",
+    "size": 135557882,
+    "sha256": "7d05848c1c8639b11c550b3579c46050079489d1dceb236e84c373ba29cbcc8b",
+    "git_oid": "21a79caeb1f8e335b21dd6165103f3c783c29264"
+   },
+   {
+    "path": "inference.yml",
+    "size": 1482,
+    "sha256": null,
+    "git_oid": "78a2bc5a88434e63bc89dfa24610827c4d89e2fa"
+   }
+  ]
+ },
+ "PaddlePaddle/PaddleOCR-VL-1.8": {
+  "revision": "7ce6ff8e4aac449e61f6086641912161b09216ae",
+  "license": "apache-2.0",
+  "files": [
+   {
+    "path": ".eval_results/mdpbench.yaml",
+    "size": 6710,
+    "sha256": null,
+    "git_oid": "cdfc10c5ac714a6ab88cc707f3860ff8cff4a512"
+   },
+   {
+    "path": ".eval_results/real5_omnidocbench.yaml",
+    "size": 1418,
+    "sha256": null,
+    "git_oid": "ab1f91b12a13e9311726cedbcd05673c261b073a"
+   },
+   {
+    "path": ".gitattributes",
+    "size": 1570,
+    "sha256": null,
+    "git_oid": "52373fe24473b1aa44333d318f578ae6bf04b49b"
+   },
+   {
+    "path": "README.md",
+    "size": 33333,
+    "sha256": null,
+    "git_oid": "4d9cce1282ff77f0a6788eb79489c1d6a54fc005"
+   },
+   {
+    "path": "added_tokens.json",
+    "size": 25435,
+    "sha256": null,
+    "git_oid": "c08f034f85f711680bc8f8f45353e2057fafb099"
+   },
+   {
+    "path": "args.json",
+    "size": 32540,
+    "sha256": null,
+    "git_oid": "9834c506cd381cc64bebaca37ec2b846e22bbc49"
+   },
+   {
+    "path": "chat_template.jinja",
+    "size": 1474,
+    "sha256": null,
+    "git_oid": "d8b8c271d7a7245d4937098f53aa372cff3dba70"
+   },
+   {
+    "path": "config.json",
+    "size": 2155,
+    "sha256": null,
+    "git_oid": "f2b63176207812a132639161dd91eaf125a1d08c"
+   },
+   {
+    "path": "configuration_paddleocr_vl.py",
+    "size": 8104,
+    "sha256": null,
+    "git_oid": "a8fd139287293301b287db6dfdaac21d7ad1a236"
+   },
+   {
+    "path": "generation_config.json",
+    "size": 133,
+    "sha256": null,
+    "git_oid": "88bae2e3665ca9c8c68085dc2714d0ede6c51c5b"
+   },
+   {
+    "path": "image_processing_paddleocr_vl.py",
+    "size": 25032,
+    "sha256": null,
+    "git_oid": "f7e28fd3c1971331581f73d573b9c4a2a4ce7a58"
+   },
+   {
+    "path": "inference.yml",
+    "size": 43,
+    "sha256": null,
+    "git_oid": "2ab6216567e8b4a7253f96d4bf4865787d0bca1b"
+   },
+   {
+    "path": "model.safetensors",
+    "size": 1917255968,
+    "sha256": "f81de9c1db9fa5efcc0e7b330ae139303293706c071bbaeea2b0e8cd21c66b61",
+    "git_oid": "230245814e10599f1671bbd3ee300defc822a6a3"
+   },
+   {
+    "path": "modeling_paddleocr_vl.py",
+    "size": 110957,
+    "sha256": null,
+    "git_oid": "1e76db41ef6c4fb8316c1c30480f1e8e28aa7299"
+   },
+   {
+    "path": "preprocessor_config.json",
+    "size": 641,
+    "sha256": null,
+    "git_oid": "d873cd63d04d9e6243999759fc30f7752dab3222"
+   },
+   {
+    "path": "processing_paddleocr_vl.py",
+    "size": 12253,
+    "sha256": null,
+    "git_oid": "73c3faeff201555fc7b52709848e3c669419dbb1"
+   },
+   {
+    "path": "processor_config.json",
+    "size": 137,
+    "sha256": null,
+    "git_oid": "033053ac4d8b5de2e47884ce85a6b4939cc58e87"
+   },
+   {
+    "path": "special_tokens_map.json",
+    "size": 1152,
+    "sha256": null,
+    "git_oid": "3c4aec2f502327373e3524be6ac37ff9070dec8b"
+   },
+   {
+    "path": "tokenizer.json",
+    "size": 11189060,
+    "sha256": "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d",
+    "git_oid": "e42528d5cae447340ed0a3e403001c88fe9b0f17"
+   },
+   {
+    "path": "tokenizer.model",
+    "size": 1614363,
+    "sha256": "34ef7db83df785924fb83d7b887b6e822a031c56e15cff40aaf9b982988180df",
+    "git_oid": "81e33aa7fdb8ef76fceb1a69f1997021f3056770"
+   },
+   {
+    "path": "tokenizer_config.json",
+    "size": 186948,
+    "sha256": null,
+    "git_oid": "286bd16a75a6ac9fd696108726dc3abb0fa399a7"
+   }
+  ]
+ }
+}

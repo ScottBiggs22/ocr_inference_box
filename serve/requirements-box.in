@@ -1,0 +1,7 @@
+# Gateway + pipeline service deps for the box (pure PyPI). paddlepaddle-gpu / paddleocr come from the
+# Paddle index and are hashed at install time into the session's process log (see docs/T4_RUNBOOK.md).
+fastapi==0.168.3
+uvicorn==0.58.0
+argon2-cffi==25.1.0
+httpx==0.29.0
+pillow==13.0.0

@@ -1,0 +1,9 @@
+{
+  "_note": "Document-level splits. A scan always follows its PDF. Test is frozen: never tune on it; no membership changes once any model has been scored on it. See initial_plan.md.",
+  "primary_target": "GB",
+  "splits": {
+    "test": ["GB_Harrowgate_24m", "IN_Deccan_24m", "CA_Maple_36m", "DE_Rheinwald_12m", "JP_Bank_06m", "NL_Zilverhaven_01m"],
+    "val": ["AE_Gulf_12m", "SG_Marina_12m", "BR_Banco_15m", "FR_Banque_06m", "SE_Norrsken_18m"],
+    "train": ["US_Cedar_36m", "AU_Wattlebay_30m", "ZA_Karoo_06m", "NG_Niger_03m", "HK_Victoria_01m", "IT_Banca_18m", "ES_Banco_03m", "MX_Banco_02m", "CH_Alpenkreuz_09m"]
+  }
+}

@@ -1,0 +1,26 @@
+[project]
+name = "ocr-poc"
+version = "0.1.0"
+description = "OCR PoC for dense financial documents: evaluation harness and backends"
+requires-python = ">=3.11"
+dependencies = [
+  "pypdfium2",
+  "Pillow",
+  "numpy",
+  "anthropic",
+  "pydantic",
+  "httpx",
+  "reportlab",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+# box-side services (pinned with hashes for the box in serve/requirements-box.txt); needed locally for their tests
+gateway = ["fastapi", "uvicorn", "argon2-cffi"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.setuptools]
+packages = []

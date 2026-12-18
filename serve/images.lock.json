@@ -1,0 +1,23 @@
+{
+ "_note": "Candidate vLLM images for the T4 feasibility gate, in the order to try. v0.35.0 is a CUDA 13.2 build (Python 3.14); the -cu129 tags are CUDA 12.9 builds (CUDA 12.9 images were dropped after v0.32). Whether any of them supports Turing sm75 is UNVERIFIED until a T4 boots it; record the winner and its digest in docs/T4_RESULTS.md.",
+ "images": {
+  "v0.35.0": {
+   "index_digest": "sha256:626d4b152473e627bf5e90e91e4e37a654e9e3701c27926e89acec55a6cc3c56",
+   "amd64_digest": "sha256:2bc6605febd23ee04e059289f098f85346c403fb43c674df16279ed1aeb7d9ff",
+   "size_gb": 10.0,
+   "pushed": "2026-12-09T09:36:04.512309Z"
+  },
+  "v0.32.0-cu129": {
+   "index_digest": "sha256:bc0445dac61accbf1c3b17fbb524a71eee0b1b32f55ba45952095e3be8991c3f",
+   "amd64_digest": "sha256:be7326dd2f0731b3c49bd7c09975b46323733dcac74757aa5d5ada60acdee217",
+   "size_gb": 11.2,
+   "pushed": "2026-10-18T10:58:36.812225Z"
+  },
+  "v0.28.0-cu129": {
+   "index_digest": "sha256:ac259a0111c6cf462a72e449962b84f7a624b5cbec24bd7d9ec3b67d40ffd1bf",
+   "amd64_digest": "sha256:50509e700235cea487715cedeb501d20a1cd15fa6a54ce93688284bd0d96995d",
+   "size_gb": 10.9,
+   "pushed": "2026-08-26T09:29:10.682969Z"
+  }
+ }
+}

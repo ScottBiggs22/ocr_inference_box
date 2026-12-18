@@ -1,3 +1,15 @@
 synthetic_statements/*
 synthetic_statements
 
+.venv/
+.env
+.env/*
+runs/
+data/labels/
+data/raw/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+.venv-paddle/
+results/
