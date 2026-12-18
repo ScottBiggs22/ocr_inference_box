@@ -14,7 +14,13 @@ for f in pipeline_key gateway_pepper keys.json; do
   perms=$(stat -c %a "$sec/$f" 2>/dev/null || stat -f %Lp "$sec/$f")
   [ "$perms" = "600" ] || { echo "REFUSING: $sec/$f has mode $perms, want 600" >&2; exit 2; }
 done
-: "${VLLM_MODEL_NAME:?}" "${PADDLE_PIPELINE_VERSION:?}"
+# Required env: LAYOUT_MODEL (HF id in models.lock.json, e.g. PaddlePaddle/PP-DocLayoutV3 | PP-DocLayoutV4)
+: "${VLLM_MODEL_NAME:?}" "${PADDLE_PIPELINE_VERSION:?}" "${LAYOUT_MODEL:?}"
+# layout weights: download the pinned revision, verify sha256/oids, and load ONLY that directory
+export SERVE_DIR="$here/serve"
+LAYOUT_MODEL_DIR=$(python3 "$here/serve/verify_weights.py" "$LAYOUT_MODEL" | tee /dev/stderr | sed -n 's/^verifying .* in //p')
+python3 "$here/serve/verify_weights.py" "$LAYOUT_MODEL" >/dev/null || { echo "layout weights failed verification" >&2; exit 1; }
+export LAYOUT_MODEL_DIR LAYOUT_MODEL_NAME="${LAYOUT_MODEL##*/}"
 export PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$here" HF_HUB_OFFLINE=1
 [ "$(stat -c %a "$vkey" 2>/dev/null || stat -f %Lp "$vkey")" = "600" ] || { echo "REFUSING: $vkey not 0600" >&2; exit 2; }
 export VLLM_API_KEY_FILE="$vkey" PIPELINE_API_KEY_FILE="$sec/pipeline_key"

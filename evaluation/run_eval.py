@@ -41,6 +41,10 @@ def load_dotenv(path: Path = ROOT / ".env") -> None:
                 os.environ.setdefault(k.strip(), v.strip().strip("'\""))
 
 
+# every backend spec that talks to our own GPU box: gets client concurrency from --workers and GPU-hour costing
+SELFHOSTED_PREFIXES = ("vllm:", "paddle-pipeline:", "ocr-gateway:")
+
+
 def git_info() -> dict:
     def run(*a):
         return subprocess.run(["git", *a], capture_output=True, text=True, cwd=ROOT).stdout.strip()
@@ -121,7 +125,7 @@ def main(argv=None) -> int:
     if a.split == "test" and not a.confirm_test and not a.docs:
         raise SystemExit("Refusing to score the frozen test split without --confirm-test (plan: never tune on test).")
     hosted = a.backend.startswith("claude:")
-    selfhosted = a.backend.startswith(("vllm:", "paddle-pipeline:"))
+    selfhosted = a.backend.startswith(SELFHOSTED_PREFIXES)
     docs = a.docs or splits.docs_for(a.split)
     if a.max_docs:
         docs = docs[: a.max_docs]

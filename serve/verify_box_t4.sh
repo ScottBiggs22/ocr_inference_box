@@ -58,20 +58,39 @@ hygiene_scan() {
 if [ "${1:-}" = "--post-launch" ]; then
   echo "=== Post-launch checks (on the box) ==="
   # every listener of ours must be loopback-only
-  listeners=$(ss -ltnH 2>/dev/null | awk '{print $4}' | grep -E ':(8000|8080|8090)$' || true)
+  # listening sockets from /proc (the box image has no ss/netstat); prints ADDR:PORT
+  listeners=$(python3 - <<'PY'
+import socket, struct
+for f, v6 in (("/proc/net/tcp", False), ("/proc/net/tcp6", True)):
+    try:
+        for line in open(f).read().splitlines()[1:]:
+            c = line.split()
+            if c[3] != "0A":
+                continue
+            h, p = c[1].split(":")
+            if v6:
+                a = socket.inet_ntop(socket.AF_INET6, b"".join(struct.pack("<I", int(h[i:i+8], 16)) for i in range(0, 32, 8)))
+            else:
+                a = socket.inet_ntoa(struct.pack("<I", int(h, 16)))
+            if int(p, 16) in (8000, 8080, 8090):
+                print(f"{a}:{int(p, 16)}" if not v6 else f"[{a}]:{int(p, 16)}")
+    except OSError:
+        pass
+PY
+)
   [ -n "$listeners" ] || bad "no listeners on 8000/8080/8090: is the stack up?"
   while IFS= read -r l; do
     [ -z "$l" ] && continue
     case "$l" in 127.0.0.1:*|"[::1]:"*) pass "$l is loopback" ;; *) bad "$l is NOT loopback-only" ;; esac
   done <<< "$listeners"
-  for spec in "8000:/v1/models" "8080:/v1/models" "8090:/parse"; do
+  for spec in "8000:/v1/models" "8080:/v1/ocr/page" "8090:/parse"; do
     port=${spec%%:*}; path=${spec#*:}
-    code=$(curl -s -o /dev/null -w '%{http_code}' -X POST "http://127.0.0.1:$port$path" -d x 2>/dev/null || echo 000)
-    [ "$port" = "8000" ] && code=$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:$port$path" 2>/dev/null || echo 000)
+    code=$(curl -s -o /dev/null -w '%{http_code}' -X POST "http://127.0.0.1:$port$path" -d x 2>/dev/null || true)
+    [ "$port" = "8000" ] && code=$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:$port$path" 2>/dev/null || true)
     [ "$code" = "401" ] && pass "port $port rejects unauthenticated requests (401)" || bad "port $port answered $code without a key (want 401)"
   done
   for path in /docs /openapi.json /readyz; do
-    code=$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:8080$path" 2>/dev/null || echo 000)
+    code=$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:8080$path" 2>/dev/null || true)
     [ "$code" = "404" ] && pass "gateway $path is absent (404)" || bad "gateway $path answered $code (want 404)"
   done
   # no secret in any process argv
